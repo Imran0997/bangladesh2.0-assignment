@@ -1,0 +1,23 @@
+td,
+th {
+    border: 1px solid black;
+}
+
+th {
+    padding: 20px 20px;
+}
+
+    {
+    border: 1px solid black;
+}
+
+table {
+    border-collapse: collapse;
+    margin: auto;
+    margin-top: 50px;
+
+}
+
+td {
+    padding: 20px 20px;
+}

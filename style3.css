@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.opinion {
+    padding: 100px 0;
+}
+
+.container {
+    max-width: 1180px;
+    margin: 0 auto;
+
+
+}
+
+.container-layout {
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.opinion-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10px;
+    background: #3177b8;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+.section-title {
+    margin-bottom: 20px;
+}
+
+.opinion-row {
+    display: flex;
+    gap: 20px;
+    padding: 14px 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.opinion-row p {
+    flex: 1;
+}
+
+.option-select {
+    border-left: 2px solid #eee;
+    padding-left: 30px;
+}
+
+.option-select select {
+    background: #3177b8;
+    color: white;
+    padding: 10px 1px;
+    border-radius: 10px;
+}

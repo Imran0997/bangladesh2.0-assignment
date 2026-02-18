@@ -1,0 +1,63 @@
+/* section */
+.opinion {
+    padding: 60px 0;
+    background: #f7f7f7;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 24px;
+}
+
+/* card */
+.opinion-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+}
+
+/* header row */
+.opinion-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 24px;
+    background: #cfeadf;
+    font-weight: 600;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+/* rows */
+.opinion-row {
+    display: flex;
+    align-items: center;
+    padding: 16px 24px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.opinion-row:last-child {
+    border-bottom: none;
+}
+
+/* question text */
+.opinion-row p {
+    flex: 1;
+    /* 🔥 main trick */
+    margin: 0;
+    font-size: 16px;
+}
+
+/* right column divider */
+.option-select {
+    padding-left: 24px;
+    border-left: 1px solid #e5e5e5;
+}
+
+/* select */
+.option-select select {
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid #9ccbb8;
+    background: #e9f6f0;
+    cursor: pointer;
+}
